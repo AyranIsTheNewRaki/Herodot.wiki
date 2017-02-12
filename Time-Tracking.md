@@ -1,1 +1,0 @@
-Personal time logs will be noted
