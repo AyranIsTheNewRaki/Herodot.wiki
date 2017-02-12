@@ -1,0 +1,1 @@
+Elaborate requirements specifications will be noted
