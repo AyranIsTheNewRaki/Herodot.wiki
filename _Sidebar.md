@@ -12,5 +12,5 @@
   * Eren Erdogan
   * Ece Ada
   * Ilker
-  * **[Taygun Gökdemir](/AyranIsTheNewRaki/SWE574/wiki/Individual-Log-of-Taygun)**
+  * **[Taygun Gökdemir](/AyranIsTheNewRaki/SWE574/wiki/Log-(Taygun-Gökdemir))**
   * Uyguronur
