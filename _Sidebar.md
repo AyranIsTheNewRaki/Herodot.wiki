@@ -1,5 +1,6 @@
 * **[Home](/AyranIsTheNewRaki/SWE574/wiki)**
 * **[Planning](/AyranIsTheNewRaki/SWE574/wiki/Schedule-Planning)**
+* **[Project and Development Management](/AyranIsTheNewRaki/SWE574/wiki/Project-and-Development-Management)**
 * **[Requirements Elicitation](/AyranIsTheNewRaki/SWE574/wiki/Requirements-Elicitation)**
 * **[Requirements Specification](/AyranIsTheNewRaki/SWE574/wiki/Requirements-Specification)**
 * **[Design Specification](/AyranIsTheNewRaki/SWE574/wiki/Design-Specification)**
