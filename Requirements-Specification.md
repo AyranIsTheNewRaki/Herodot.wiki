@@ -7,7 +7,7 @@
 3. User should search for and find web resources he wants to annotate
 4. User should annotate on web resources
     1. Web resources should include text and multimedia content (image and video)
-    2. User should be able to select some part of a any resource and annotate just that part
+    2. User should be able to select some part of a resource and annotate just that part
 
 ## Non Functional Requirements
 
