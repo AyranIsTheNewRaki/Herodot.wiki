@@ -8,6 +8,7 @@
 4. User should annotate on web resources
     1. Web resources should include text and multimedia content (image and video)
     2. User should be able to select some part of a resource and annotate just that part
+5. User should view all annotations on a web resource
 
 ## Non Functional Requirements
 
