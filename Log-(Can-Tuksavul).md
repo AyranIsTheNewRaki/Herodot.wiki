@@ -3,3 +3,4 @@
 | Preparing questions for RE | 12-02-17   | 15:08:00   | 12-02-17 | 16:08:00 | 1:00:00  |
 | Beautify github            | 12-02-17   | 16:08:00   | 12-02-17 | 17:08:00 | 1:00:00  |
 | Investigate Web Annotation | 12-02-17   | 17:11:06   | 12-02-17 | 18:11:06 | 1:00:00  |
+| Investigate Web Annotation | 20-02-17   | 5:55:03    | 20-02-17 | 7:40:19  | 1:45:16  |
