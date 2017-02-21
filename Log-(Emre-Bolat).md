@@ -5,4 +5,5 @@
 | Web Annotation Research | #1 | -- | 1 | 12.02.2017 | 12.02.2017 | 1 |
 | Wiki Page Creation | #1 | -- | 1 | 12.02.2017 | 12.02.2017 | 1 |
 | Spring Boot Security Research | #2 | -- | 3 | 19.02.2017 | 19.02.2017 | 5 |
-| **TOTAL** | -- | -- | **5.5** | -- | -- | **7.5** |
+| Create a Contributing Guideline | #3 | [#10](https://github.com/AyranIsTheNewRaki/Herodot/issues/10) | 2 | 21.02.2017 | 21.02.2017 | 2.5 |
+| **TOTAL** | -- | -- | **7.5** | -- | -- | **10** |
