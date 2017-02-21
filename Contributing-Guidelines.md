@@ -66,6 +66,8 @@
 
 ## References
 
+* [Download GitHub Desktop](https://desktop.github.com/)
+
 * [Git Branching Model](http://nvie.com/posts/a-successful-git-branching-model/)
 
 * [Official Git Documentation](https://git-scm.com/docs)
