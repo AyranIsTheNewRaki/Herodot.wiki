@@ -1,17 +1,18 @@
-* **[Home](/AyranIsTheNewRaki/SWE574/wiki)**
-* **[Planning](/AyranIsTheNewRaki/SWE574/wiki/Schedule-Planning)**
-* **[Project and Development Management](/AyranIsTheNewRaki/SWE574/wiki/Project-and-Development-Management)**
-* **[Requirements Elicitation](/AyranIsTheNewRaki/SWE574/wiki/Requirements-Elicitation)**
-* **[Requirements Specification](/AyranIsTheNewRaki/SWE574/wiki/Requirements-Specification)**
-* **[Design Specification](/AyranIsTheNewRaki/SWE574/wiki/Design-Specification)**
-* **[User Manual](https://github.com/AyranIsTheNewRaki/SWE574/wiki/User-Manual)**
-* **[Dump](/AyranIsTheNewRaki/SWE574/wiki/Dump)**
-* **[Personal Logs](/AyranIsTheNewRaki/SWE574/wiki/Personal-Logs)**
-  * **[Emre Bolat](/AyranIsTheNewRaki/SWE574/wiki/Log-(Emre-Bolat))**
-  * **[İdil Gün](/AyranIsTheNewRaki/SWE574/wiki/Log-(Idil-Gün))**
-  * **[Can Tuksavul](/AyranIsTheNewRaki/SWE574/wiki/Log-(Can-Tuksavul))**
+* **[Home](/AyranIsTheNewRaki/Herodot/wiki)**
+* **[Planning](/AyranIsTheNewRaki/Herodot/wiki/Schedule-Planning)**
+* **[Project and Development Management](/AyranIsTheNewRaki/Herodot/wiki/Project-and-Development-Management)**
+* **[Requirements Elicitation](/AyranIsTheNewRaki/Herodot/wiki/Requirements-Elicitation)**
+* **[Requirements Specification](/AyranIsTheNewRaki/Herodot/wiki/Requirements-Specification)**
+* **[Design Specification](/AyranIsTheNewRaki/Herodot/wiki/Design-Specification)**
+* **[User Manual](https://github.com/AyranIsTheNewRaki/Herodot/wiki/User-Manual)**
+* **[Dump](/AyranIsTheNewRaki/Herodot/wiki/Dump)**
+* **[Contributing Guidelines](/AyranIsTheNewRaki/Herodot/wiki/Contributing-Guidelines)**
+* **[Personal Logs](/AyranIsTheNewRaki/Herodot/wiki/Personal-Logs)**
+  * **[Emre Bolat](/AyranIsTheNewRaki/Herodot/wiki/Log-(Emre-Bolat))**
+  * **[İdil Gün](/AyranIsTheNewRaki/Herodot/wiki/Log-(Idil-Gün))**
+  * **[Can Tuksavul](/AyranIsTheNewRaki/Herodot/wiki/Log-(Can-Tuksavul))**
   * Eren Erdogan
   * Ece Ada
   * Ilker
-  * **[Taygun Gökdemir](/AyranIsTheNewRaki/SWE574/wiki/Log-(Taygun-Gökdemir))**
+  * **[Taygun Gökdemir](/AyranIsTheNewRaki/Herodot/wiki/Log-(Taygun-Gökdemir))**
   * Uyguronur
