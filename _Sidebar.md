@@ -13,7 +13,7 @@
   * **[İdil Gün](/AyranIsTheNewRaki/Herodot/wiki/Log-(Idil-Gün))**
   * **[Can Tuksavul](/AyranIsTheNewRaki/Herodot/wiki/Log-(Can-Tuksavul))**
   * Eren Erdogan
-  * Nur Ertem
+  * **[Nur Ertem](/AyranIsTheNewRaki/Herodot/wiki/Log-(Nur-EU))**
   * Ilker
   * **[Taygun Gökdemir](/AyranIsTheNewRaki/Herodot/wiki/Log-(Taygun-Gökdemir))**
   * Uyguronur
