@@ -16,4 +16,4 @@
   * **[Nur Ertem](/AyranIsTheNewRaki/Herodot/wiki/Log-(Nur-EU))**
   * Ilker
   * **[Taygun Gökdemir](/AyranIsTheNewRaki/Herodot/wiki/Log-(Taygun-Gökdemir))**
-  * Uyguronur
+  * **[Onur Uygur](/AyranIsTheNewRaki/Herodot/wiki/Log-(Onur-Uygur))**
