@@ -7,6 +7,7 @@
 * **[User Manual](https://github.com/AyranIsTheNewRaki/Herodot/wiki/User-Manual)**
 * **[Dump](/AyranIsTheNewRaki/Herodot/wiki/Dump)**
 * **[Contributing Guidelines](/AyranIsTheNewRaki/Herodot/wiki/Contributing-Guidelines)**
+* **[Group Communication](/AyranIsTheNewRaki/Herodot/wiki/Group-Communication)**
 * **[Personal Logs](/AyranIsTheNewRaki/Herodot/wiki/Personal-Logs)**
   * **[Emre Bolat](/AyranIsTheNewRaki/Herodot/wiki/Log-(Emre-Bolat))**
   * **[İdil Gün](/AyranIsTheNewRaki/Herodot/wiki/Log-(Idil-Gün))**
