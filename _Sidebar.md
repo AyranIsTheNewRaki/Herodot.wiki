@@ -14,6 +14,6 @@
   * **[Can Tuksavul](/AyranIsTheNewRaki/Herodot/wiki/Log-(Can-Tuksavul))**
   * **[Eren Erdogan] (/AyranIsTheNewRaki/Herodot/wiki/Log-(Eren-Erdoğan))**
   * **[Nur Ertem](/AyranIsTheNewRaki/Herodot/wiki/Log-(Nur-EU))**
-  * Ilker
+  * **[Ilker Yilmaz](/AyranIsTheNewRaki/Herodot/wiki/Log-(Nur-EU))**
   * **[Taygun Gökdemir](/AyranIsTheNewRaki/Herodot/wiki/Log-(Taygun-Gökdemir))**
   * **[Onur Uygur](/AyranIsTheNewRaki/Herodot/wiki/Log-(Onur-Uygur))**
