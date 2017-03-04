@@ -48,3 +48,4 @@ DCMI metadata terms, namescapes and elements are used in the below attributes si
 ![](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/DocNur/HeritagePropertiesTable.png)
 
 
+
