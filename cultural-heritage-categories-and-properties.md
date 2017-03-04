@@ -42,10 +42,10 @@ Before we proceed on more terminology to clarify: dc and dcterms
 DCMI metadata terms, namescapes and elements are used in the below attributes since metadata is the backbone of this linked data schema 
 
 ![](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/DocNur/HeredotIcon.png)
-![](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/DocNur/HeritageCategoriesChart.png)
+![](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/DocNur/HeritageCategoriesChart.PNG)
 ![](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/DocNur/HeritageObject.jpg)
 ![](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/DocNur/HeritageObjectPropertiesMap.png)
-![](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/DocNur/HeritagePropertiesTable.png)
+![](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/DocNur/HeritagePropertiesTable.PNG)
 
 
 
