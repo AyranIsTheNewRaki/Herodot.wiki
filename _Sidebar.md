@@ -12,7 +12,7 @@
   * **[Emre Bolat](/AyranIsTheNewRaki/Herodot/wiki/Log-(Emre-Bolat))**
   * **[İdil Gün](/AyranIsTheNewRaki/Herodot/wiki/Log-(Idil-Gün))**
   * **[Can Tuksavul](/AyranIsTheNewRaki/Herodot/wiki/Log-(Can-Tuksavul))**
-  * **[Eren Erdogan] (/AyranIsTheNewRaki/Herodot/wiki/Log-(Eren-Erdoğan))**
+  * **[Eren Erdogan](/AyranIsTheNewRaki/Herodot/wiki/Log-(Eren-Erdoğan))**
   * **[Nur Ertem](/AyranIsTheNewRaki/Herodot/wiki/Log-(Nur-EU))**
   * **[Ilker Yilmaz](/AyranIsTheNewRaki/Herodot/wiki/Log-(Ilker-Yilmaz))**
   * **[Taygun Gökdemir](/AyranIsTheNewRaki/Herodot/wiki/Log-(Taygun-Gökdemir))**
