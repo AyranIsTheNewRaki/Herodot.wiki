@@ -41,11 +41,11 @@ Before we proceed on more terminology to clarify: dc and dcterms
 [http://dublincore.org/documents/2012/06/14/dcmi-terms/?v=terms](http://dublincore.org/documents/2012/06/14/dcmi-terms/?v=terms)
 DCMI metadata terms, namescapes and elements are used in the below attributes since metadata is the backbone of this linked data schema 
 
-![](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/DocNur/HeredotIcon.png)
-![](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/DocNur/HeritageCategoriesChart.PNG)
-![](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/DocNur/HeritageObject.jpg)
-![](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/DocNur/HeritageObjectPropertiesMap.png)
-![](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/DocNur/HeritagePropertiesTable.PNG)
+![](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/Images/HeredotIcon.png)
+![](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/Images/HeritageCategoriesChart.PNG)
+![](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/Images/HeritageObject.jpg)
+![](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/Images/HeritageObjectPropertiesMap.png)
+![](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/Images/HeritagePropertiesTable.PNG)
 
 
 
