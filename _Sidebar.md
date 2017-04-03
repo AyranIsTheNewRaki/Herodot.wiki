@@ -1,13 +1,13 @@
 * **[Home](/AyranIsTheNewRaki/Herodot/wiki)**
-* **[Planning](/AyranIsTheNewRaki/Herodot/wiki/Schedule-Planning)**
-* **[Project and Development Management](/AyranIsTheNewRaki/Herodot/wiki/Project-and-Development-Management)**
-* **[Requirements Elicitation](/AyranIsTheNewRaki/Herodot/wiki/Requirements-Elicitation)**
-* **[Requirements Specification](/AyranIsTheNewRaki/Herodot/wiki/Requirements-Specification)**
-* **[Design Specification](/AyranIsTheNewRaki/Herodot/wiki/Design-Specification)**
-* **[User Manual](https://github.com/AyranIsTheNewRaki/Herodot/wiki/User-Manual)**
-* **[Dump](/AyranIsTheNewRaki/Herodot/wiki/Dump)**
+*  **[Project and Development Management](/AyranIsTheNewRaki/Herodot/wiki/Project-and-Development-Management)**
 * **[Contributing Guidelines](/AyranIsTheNewRaki/Herodot/wiki/Contributing-Guidelines)**
 * **[Group Communication](/AyranIsTheNewRaki/Herodot/wiki/Group-Communication)**
+* **[Research on Cultural Heritage](/AyranIsTheNewRaki/Herodot/wiki/cultural-heritage-categories-and-properties)**
+* **[Research compiled](/AyranIsTheNewRaki/Herodot/wiki/Research-on-web-annotation,-data-model,-standards-etc.)**
+* **[Requirements Elicitation](/AyranIsTheNewRaki/Herodot/wiki/Requirements-Elicitation)**
+* **[Requirements Specification](/AyranIsTheNewRaki/Herodot/wiki/Requirements-Specification)**
+* **[Software Design Document](/AyranIsTheNewRaki/Herodot/wiki/Design-Specification)**
+* **[Planning](/AyranIsTheNewRaki/Herodot/wiki/Schedule-Planning)**
 * **[Personal Logs](/AyranIsTheNewRaki/Herodot/wiki/Personal-Logs)**
   * **[Emre Bolat](/AyranIsTheNewRaki/Herodot/wiki/Log-(Emre-Bolat))**
   * **[İdil Gün](/AyranIsTheNewRaki/Herodot/wiki/Log-(Idil-Gün))**
