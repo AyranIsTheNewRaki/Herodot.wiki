@@ -6,7 +6,7 @@
 * **[Research compiled](/AyranIsTheNewRaki/Herodot/wiki/Research-on-web-annotation,-data-model,-standards-etc.)**
 * **[Requirements Elicitation](/AyranIsTheNewRaki/Herodot/wiki/Requirements-Elicitation)**
 * **[Requirements Specification](/AyranIsTheNewRaki/Herodot/wiki/Requirements-Specification)**
-* **[Software Design Document](/AyranIsTheNewRaki/Herodot/wiki/Design-Specification)**
+* **[Software Design Document](/AyranIsTheNewRaki/Herodot/wiki/Software-Design-Document)**
 * **[Planning](/AyranIsTheNewRaki/Herodot/wiki/Schedule-Planning)**
 * **[Personal Logs](/AyranIsTheNewRaki/Herodot/wiki/Personal-Logs)**
   * **[Emre Bolat](/AyranIsTheNewRaki/Herodot/wiki/Log-(Emre-Bolat))**
