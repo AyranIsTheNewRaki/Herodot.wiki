@@ -2,6 +2,7 @@
 *  **[Project and Development Management](/AyranIsTheNewRaki/Herodot/wiki/Project-and-Development-Management)**
 * **[Contributing Guidelines](/AyranIsTheNewRaki/Herodot/wiki/Contributing-Guidelines)**
 * **[Group Communication](/AyranIsTheNewRaki/Herodot/wiki/Group-Communication)**
+* **[Milestone Reports](/AyranIsTheNewRaki/Herodot/wiki/Milestones-Report-Hub)**
 * **[Research on Cultural Heritage](/AyranIsTheNewRaki/Herodot/wiki/cultural-heritage-categories-and-properties)**
 * **[Research compiled](/AyranIsTheNewRaki/Herodot/wiki/Research-on-web-annotation,-data-model,-standards-etc.)**
 * **[Requirements Elicitation](/AyranIsTheNewRaki/Herodot/wiki/Requirements-Elicitation)**
