@@ -35,7 +35,7 @@ The improvement progress for the "Add Heritage Item" consissted below work:
 
 All the issues has been commented on and discussed on Github as a team. 
 
-**_Next Milestone: Creating System V1 _**
+_Next Milestone: Creating System V1_ 
 
 
 
