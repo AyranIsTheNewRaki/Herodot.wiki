@@ -23,7 +23,19 @@ After our presentation session for the project plan milestone, Ms. Uskudarli has
 
 We have started to keep milestone reports from then and present them in class as a ritual. Our milestone reports cover about the issues that we closed, our aim for that sprint and what is our next step.
 
-We have also integrated the missing miletones to our project plan as well.
+We have also integrated the missing miletones to our project plan as well. We finalized the complete milestone list on the 3rd of April on our team meeting.
+
+**3. Web UI Improvements on Add Heritage Item (Closed on 9th of April)**
+
+The improvement progress for the "Add Heritage Item" consissted below work:
+
+* Changes made based on web mock-up v3
+* Adding Heritage Item page is redesigned
+* Logo is added 
+
+All the issues has been commented on and discussed on Github as a team. 
+
+Next Milestone: Creating System V1 
 
 
 
