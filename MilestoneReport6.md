@@ -17,4 +17,8 @@ We have created thumbnail picture  for each category in CHO in line with bootstr
 
 **2. Annotatorjs integration and showcase**
 
-We have completed the steps of loading annotation library and creating a simple page to showcase API.
+We have completed the steps of loading annotation library and creating a simple page to showcase API.Edited with project pipeline, assignee, milestone, estimate to show up on project board with valid data.
+
+It was important for us to do some research on Cultural Heritage Object categories to integrate our project since users need to filter their search. So a user will be able to start to limit his search criteria.
+
+Next milestone: View System V2
