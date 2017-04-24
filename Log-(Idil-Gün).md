@@ -10,3 +10,4 @@ Personal logs will be added here.
 | Mobile Development - SignUp Form | #5 | [23](https://github.com/AyranIsTheNewRaki/SWE574/issues/23)| 2 | 20.03.2017 | 20.03.2017 | 1.30 |
 | Mobile Development - SignUp or Login | #6 | [23](https://github.com/AyranIsTheNewRaki/SWE574/issues/23)| 2 | 30.03.2017 | 30.03.2017 | 2.30 |
 | Mobile Development - Go to New Activity| #8 | [23](https://github.com/AyranIsTheNewRaki/SWE574/issues/23)| 1 | 12.04.2017 | 12.04.2017 | 1.30 |
+| Mobile Development - Add CHO item| #9 | [23](https://github.com/AyranIsTheNewRaki/SWE574/issues/23)| 2 | 19.04.2017 | 19.04.2017 | 1.30 |
