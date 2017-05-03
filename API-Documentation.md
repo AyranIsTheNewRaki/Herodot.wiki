@@ -7,10 +7,10 @@
 | [**GET**](#refresh-token) | [api.herodot.world/refresh](#refresh-token) | Refresh Token |
 | [**GET**](#user-details) | [api.herodot.world/user](#user-details) | User Details |
 | [**POST**](#create-heritage) | [api.herodot.world/heritage](#create-heritage) | Create Heritage |
-| [**PUT**](#update) | [api.herodot.world/heritage](#update) | Update Heritage |
-| [**GET**](#get-one) | [api.herodot.world/heritage/1](#get-one) | Get Heritage by ``id`` |
-| [**GET**](#get-all) | [api.herodot.world/heritage](#get-all) | Get All Heritages |
-| [**DELETE**](#delete) | [api.herodot.world/heritage/1](#delete) | Delete a Heritage by ``id`` |
+| [**PUT**](#update-heritage) | [api.herodot.world/heritage](#update-heritage) | Update Heritage |
+| [**GET**](#get-heritage-by-id) | [api.herodot.world/heritage/1](#get-heritage-by-id) | Get Heritage by ``id`` |
+| [**GET**](#get-all-heritages) | [api.herodot.world/heritage](#get-all-heritages) | Get All Heritages |
+| [**DELETE**](#delete-a-heritage-by-id) | [api.herodot.world/heritage/1](#delete-a-heritage-by-id) | Delete a Heritage by ``id`` |
 
 ## Register
 **POST** ``api.herodot.world/register``
@@ -195,6 +195,166 @@ Authorization : "YourJWTtoken"
 **Status**
 ```
 201 CREATED
+```
+
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/0467e472e4e92cbfee61)
+
+## Update Heritage
+**PUT** ``api.herodot.world/heritage``
+
+Updates a heritage.
+
+### Request
+
+**Header**
+
+```
+Content-Type: application/json
+Authorization : "YourJWTtoken"
+```
+
+**Body**
+```
+{
+  "id" : 1,
+  "title" : "Heritage Test",
+  "category" : "Architecture",
+  "description": "Description for Heritage Test",
+  "timeLocations" : ["{ 'test' : 'JSON testing' }", "{ 'another':'test'}"]
+}
+```
+
+### Response
+
+**Body**
+```
+{
+  "id": 1,
+  "userId": 1,
+  "username": "HerodotUser",
+  "title": "Heritage Test",
+  "description": "Description for Heritage Test",
+  "category": "Architecture",
+  "timeLocations": [
+    "{ 'test' : 'JSON testing' }",
+    "{ 'another':'test'}"
+  ]
+}
+```
+
+**Status**
+```
+200 OK
+```
+
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/0467e472e4e92cbfee61)
+
+## Get Heritage by ``id``
+**GET** ``api.herodot.world/heritage/1``
+
+Gets a Heritage by ``id``.
+
+### Request
+
+**Header**
+
+```
+Authorization : "YourJWTtoken"
+```
+
+### Response
+
+**Body**
+```
+{
+  "id": 1,
+  "userId": 1,
+  "username": "HerodotUser",
+  "title": "Heritage Test",
+  "description": "Description for Heritage Test",
+  "category": "Architecture",
+  "timeLocations": [
+    "{ 'test' : 'JSON testing' }",
+    "{ 'another':'test'}"
+  ]
+}
+```
+
+**Status**
+```
+200 OK
+```
+
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/0467e472e4e92cbfee61)
+
+## Get All Heritages`
+**GET** ``api.herodot.world/heritage``
+
+Get all Heritages.
+
+### Request
+
+**Header**
+
+```
+Authorization : "YourJWTtoken"
+```
+
+### Response
+
+**Body**
+```
+{
+  "id": 1,
+  "userId": 1,
+  "username": "HerodotUser",
+  "title": "Heritage Test",
+  "description": "Description for Heritage Test",
+  "category": "Architecture",
+  "timeLocations": [
+    "{ 'test' : 'JSON testing' }",
+    "{ 'another':'test'}"
+  ]
+},
+{
+  "id": 2,
+  "userId": 1,
+  "username": "HerodotUser",
+  "title": "Heritage Test2",
+  "description": "Description for Heritage Test2",
+  "category": "Architecture",
+  "timeLocations": [
+    "{ 'test' : 'JSON testing2' }",
+    "{ 'another':'test2'}"
+  ]
+}
+```
+
+**Status**
+```
+200 OK
+```
+
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/0467e472e4e92cbfee61)
+
+## Get All Heritages`
+**DELETE** ``api.herodot.world/heritage/1``
+
+Delete a Heritages by ``id``.
+
+### Request
+
+**Header**
+
+```
+Authorization : "YourJWTtoken"
+```
+
+### Response
+
+**Status**
+```
+204 NO CONTENT
 ```
 
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/0467e472e4e92cbfee61)
