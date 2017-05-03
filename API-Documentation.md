@@ -287,7 +287,7 @@ Authorization : "YourJWTtoken"
 
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/0467e472e4e92cbfee61)
 
-## Get All Heritages`
+## Get All Heritages
 **GET** ``api.herodot.world/heritage``
 
 Get all Heritages.
@@ -337,10 +337,10 @@ Authorization : "YourJWTtoken"
 
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/0467e472e4e92cbfee61)
 
-## Get All Heritages`
+## Delete a Heritage by ``id``
 **DELETE** ``api.herodot.world/heritage/1``
 
-Delete a Heritages by ``id``.
+Delete a Heritage by ``id``.
 
 ### Request
 
