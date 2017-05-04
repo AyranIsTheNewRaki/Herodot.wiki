@@ -11,5 +11,5 @@ Personal logs will be added here.
 | Mobile Development - SignUp or Login | [23](https://github.com/AyranIsTheNewRaki/SWE574/issues/23)| 2 | 30.03.2017 | 30.03.2017 | 2.30 |
 | Mobile Development - Go to New Activity| [23](https://github.com/AyranIsTheNewRaki/SWE574/issues/23)| 1 | 12.04.2017 | 12.04.2017 | 1.30 |
 | Mobile Development - Add CHO item| [23](https://github.com/AyranIsTheNewRaki/SWE574/issues/23)| 2 | 19.04.2017 | 19.04.2017 | 1.30 |
-| Mobile Development - Add CHO item Map View| [23](https://github.com/AyranIsTheNewRaki/SWE574/issues/23)| 5 | 03.05.2017 | - ongoing | -  |
+| Mobile Development - Add CHO item Map View| [61](https://github.com/AyranIsTheNewRaki/SWE574/issues/61)| 5 | 03.05.2017 | - ongoing | -  |
 | Mobile Development - Consume Sign Up Api Call| [23](https://github.com/AyranIsTheNewRaki/SWE574/issues/23)| 1 | 04.05.2017 | 04.05.2017 | 2,5 |
