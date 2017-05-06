@@ -13,4 +13,4 @@ Personal logs will be added here.
 | Mobile Development - Add CHO item| [23](https://github.com/AyranIsTheNewRaki/SWE574/issues/23)| 2 | 19.04.2017 | 19.04.2017 | 1.30 |
 | Mobile Development - Add CHO item Map View| [61](https://github.com/AyranIsTheNewRaki/SWE574/issues/61)| 5 | 03.05.2017 | 05.05.2017 | 7  |
 | Mobile Development - Consume Sign Up Api Call| [23](https://github.com/AyranIsTheNewRaki/SWE574/issues/23)| 1 | 04.05.2017 | 04.05.2017 | 2,5 |
-| Mobile Development - Consume Add CHO Api Call| [61](https://github.com/AyranIsTheNewRaki/SWE574/issues/61)| 1 | 05.05.2017 | - | - |
+| Mobile Development - Consume Add CHO Api Call| [61](https://github.com/AyranIsTheNewRaki/SWE574/issues/61)| 1 | 05.05.2017 | 06.05.2017| 9 |
