@@ -16,3 +16,6 @@
 ![](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/Images/Copy%20of%20herodotHome2.png)
 
 ![mockup](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/Images/Copy%20of%20herodotHome3.png)
+
+## Mobile Component (Client) Design
+![](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/Images/MobileDesignClientServer.png)
