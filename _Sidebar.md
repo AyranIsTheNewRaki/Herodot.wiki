@@ -10,6 +10,7 @@
 * **[Requirements Specification](/AyranIsTheNewRaki/Herodot/wiki/Requirements-Specification)**
 * **[Software Design Document](/AyranIsTheNewRaki/Herodot/wiki/Software-Design-Document)**
 * **[Planning](/AyranIsTheNewRaki/Herodot/wiki/Schedule-Planning)**
+* **[Planning](/AyranIsTheNewRaki/Herodot/wiki/Deployment-Configurations-of-Front-end-Application-to-Nginx-on-Debian)**
 * **[Personal Logs](/AyranIsTheNewRaki/Herodot/wiki/Personal-Logs)**
   * **[Emre Bolat](/AyranIsTheNewRaki/Herodot/wiki/Log-(Emre-Bolat))**
   * **[İdil Gün](/AyranIsTheNewRaki/Herodot/wiki/Log-(Idil-Gün))**
