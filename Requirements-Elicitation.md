@@ -45,7 +45,7 @@
     24.7.   Members shall be able to choose the item's related category from the categories provided in the web site schema and database item type like: tradition, architecture.
     24.8.   Members shall be able to add the database type of the item like: image or text. 
     24.9.   Members shall be able to add construction beginning date to the item
-Members shall be able to add end construction date to the item
+    24.10.  Members shall be able to add end construction date to the item
 
 ## Questions For Instructor
 Some suggestions for contents of the Homepage?
