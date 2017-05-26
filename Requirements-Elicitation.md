@@ -14,8 +14,10 @@
 5.    Annotations and heritage items shall be separated
 6.    Annotations shall be able to written by anyone on the item heritage page 
 7.    There will be two user types
+
     7.1.    Visitor
     7.2.    Member
+
 8.    Members shall be able to do everything that visitors can do
 9.    Visitors shall browse Homepage, Heritage Item Detail pages, Sign Up page and Login page.
 10.    Visitors shall see annotations on Heritage Item Detail pages.
