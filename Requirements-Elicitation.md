@@ -14,8 +14,8 @@
 5.    Annotations and heritage items shall be separated
 6.    Annotations shall be able to written by anyone on the item heritage page 
 7.    There will be two user types
-  7.1.    Visitor
-  7.2.    Member
+    7.1.    Visitor
+    7.2.    Member
 8.    Members shall be able to do everything that visitors can do
 9.    Visitors shall browse Homepage, Heritage Item Detail pages, Sign Up page and Login page.
 10.    Visitors shall see annotations on Heritage Item Detail pages.
@@ -33,15 +33,15 @@
 22.    Members shall be able to take instant photo when add a heritage item on mobile application
 23.    Heritage items shall have item types
 24.    Each heritage object shall have the following set of properties: 
-  24.1. Members shall be able to add description to the item in free text format
-  24.2. Members shall be able to add format of the actual cultural heritage item like paper, oral, stone etc.
-  24.3. The unique identifier shall be provided by the service provider in case of a new instance creation like: RP-T-1952-380
-  24.4. Members shall be able to add language in the ISO 639 2 0r 3 letter primary language tag like: tr, se, ar
-  24.5. Members shall be able to add subject of the CHO like: trombone, statue etc. 
-  24.6. Members shall be able to add the current location of the CHO with coordinates or city name
-  24.7. Members shall be able to choose the item's related category from the categories provided in the web site schema and database item type like: tradition, architecture.
-  24.8. Members shall be able to add the database type of the item like: image or text. 
-  24.9. Members shall be able to add construction beginning date to the item
+    24.1. Members shall be able to add description to the item in free text format
+    24.2. Members shall be able to add format of the actual cultural heritage item like paper, oral, stone etc.
+    24.3. The unique identifier shall be provided by the service provider in case of a new instance creation like: RP-T-1952-380
+    24.4. Members shall be able to add language in the ISO 639 2 0r 3 letter primary language tag like: tr, se, ar
+    24.5. Members shall be able to add subject of the CHO like: trombone, statue etc. 
+    24.6. Members shall be able to add the current location of the CHO with coordinates or city name
+    24.7. Members shall be able to choose the item's related category from the categories provided in the web site schema and database item type like: tradition, architecture.
+    24.8. Members shall be able to add the database type of the item like: image or text. 
+    24.9. Members shall be able to add construction beginning date to the item
 Members shall be able to add end construction date to the item
 
 ## Questions For Instructor
