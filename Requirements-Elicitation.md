@@ -1,5 +1,6 @@
 1.    The system shall have a mobile application and a web application
 2.    There shall be 7 pages on web
+  2.1.Homepage
    1.    Homepage
    2.    Category Items
    3.    Heritage Item Detail
