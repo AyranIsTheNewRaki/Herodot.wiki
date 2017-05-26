@@ -1,13 +1,12 @@
 1.    The system shall have a mobile application and a web application
-2.    There shall be 7 pages on mobile and web
+2.    There shall be 6 pages on mobile and web
 
     2.1.    Homepage
     2.2.    Category Items
     2.3.    Heritage Item Detail
-    2.4.    Sign Up
-    2.5.    Login
-    2.6.    Add Heritage Item
-    2.7.    My Heritages
+    2.4.    Sign Up and Login
+    2.5.    Add Heritage Item
+    2.6.    My Heritages
 
 3.    Annotations shall be only available on Heritage Item Detail pages, which contain detailed information about specific item
 4.    Annotations shall be only in text and image format
