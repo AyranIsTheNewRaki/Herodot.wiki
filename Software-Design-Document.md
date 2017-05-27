@@ -21,4 +21,4 @@
 ![](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/Images/MobileDesignClientServer.png)
 
 ## Mobile Component Diagram
-https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/Images/MobileComponentDiagram.png
+![](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/Images/MobileComponentDiagram.png)
