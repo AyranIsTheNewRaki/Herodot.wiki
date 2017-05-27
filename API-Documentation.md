@@ -44,7 +44,7 @@ Content-Type: application/json
 201 CREATED
 ```
 
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/0467e472e4e92cbfee61)
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/167dff110326a4a778f1)
 
 ## Authentication
 **POST** ``api.herodot.world/auth``
@@ -81,7 +81,7 @@ Content-Type: application/json
 200 OK
 ```
 
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/0467e472e4e92cbfee61)
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/167dff110326a4a778f1)
 
 ## Refresh Token
 **GET** ``api.herodot.world/refresh``
@@ -110,7 +110,7 @@ Authorization : "YourExpiredJWTtoken"
 200 OK
 ```
 
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/0467e472e4e92cbfee61)
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/167dff110326a4a778f1)
 
 ## User Details
 **GET** ``api.herodot.world/user``
@@ -148,7 +148,7 @@ Authorization : "YourJWTtoken"
 200 OK
 ```
 
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/0467e472e4e92cbfee61)
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/167dff110326a4a778f1)
 
 ## Create Heritage
 **POST** ``api.herodot.world/heritage``
@@ -197,7 +197,7 @@ Authorization : "YourJWTtoken"
 201 CREATED
 ```
 
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/0467e472e4e92cbfee61)
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/167dff110326a4a778f1)
 
 ## Update Heritage
 **PUT** ``api.herodot.world/heritage``
@@ -247,7 +247,7 @@ Authorization : "YourJWTtoken"
 200 OK
 ```
 
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/0467e472e4e92cbfee61)
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/167dff110326a4a778f1)
 
 ## Get Heritage by ``id``
 **GET** ``api.herodot.world/heritage/1``
@@ -285,7 +285,7 @@ Authorization : "YourJWTtoken"
 200 OK
 ```
 
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/0467e472e4e92cbfee61)
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/167dff110326a4a778f1)
 
 ## Get All Heritages
 **GET** ``api.herodot.world/heritage``
@@ -335,7 +335,7 @@ Authorization : "YourJWTtoken"
 200 OK
 ```
 
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/0467e472e4e92cbfee61)
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/167dff110326a4a778f1)
 
 ## Delete a Heritage by ``id``
 **DELETE** ``api.herodot.world/heritage/1``
@@ -357,4 +357,4 @@ Authorization : "YourJWTtoken"
 204 NO CONTENT
 ```
 
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/0467e472e4e92cbfee61)
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/167dff110326a4a778f1)
