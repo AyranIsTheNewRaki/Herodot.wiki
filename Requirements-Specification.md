@@ -9,6 +9,7 @@
     1. Web resources should include text and multimedia content (image and video)
     2. User should be able to select some part of a resource and annotate just that part
 5. User should view all annotations on a web resource
+6. User should seatch and add "Cultural Heritage Item".
 
 ## Non Functional Requirements
 
