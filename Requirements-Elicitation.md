@@ -29,6 +29,9 @@
 17.    Visitors shall be able to login to the system if they already signed up to the system
 18.    Visitors turned into Members when they logged in to the system
 19.    Members shall be able to add heritage items
+
+    19.1. Members shall be able to add heritage items with map featurette
+
 20.    Members shall be able to browse heritage items that they added on My Heritages page
 21.    Different members shall be able to add same heritage items.
 22.    Members shall be able to take instant photo when add a heritage item on mobile application
