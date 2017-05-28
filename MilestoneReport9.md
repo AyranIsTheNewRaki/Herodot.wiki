@@ -13,6 +13,7 @@ The API is documented. API documentation can be accessed via this link:
 https://github.com/AyranIsTheNewRaki/Herodot/wiki/API-Documentation
 
 API is deployed to this link:
+
 http://api.herodot.world/
 
 API is connected to the Front End code in this sprint
