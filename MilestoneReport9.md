@@ -16,7 +16,7 @@ API is deployed to this link:
 
 http://api.herodot.world/
 
-API is connected to the Front End code in this sprint
+API is successfully connected to the Front End code in this sprint.
 
 
 
