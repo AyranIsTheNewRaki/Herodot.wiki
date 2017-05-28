@@ -1,38 +1,32 @@
-# Milestone Report for Sprint #5
-## SANITY CHECK WITH REGISTRATION PROTOTYPE (CLOSED ON 3RD OF APR)
+# Milestone Report for Sprint #4
+## PROJECT PLANNING AND HIGH LEVEL ARCHITECTURE FORMATION (CLOSED ON 10TH OF APR)
 
 This milestone consists of the issues stated below:
 
-1. Mobile Design & Development
-2. Milestone integration to the project plan
-3. Web UI improvements on Add Heritage Item
+1. Feasibility Study of Cultural Heritage
+2. High Level Architecture Formation
+3. Create Base Project in Spring Framework
+4. Create Base UI Project
+5. Project Plan Design
+
 
 A brieft summary about the milestone could be also found below:
 
 We have started implementation of backend, web front-end and mobile components individually. These components come together and communicate without any issues. Registration functionality is a good candidate for this sanity check as it is one of our requirements. We will need to have the backend deployed so that our front end components  can consume the API it provides.
 
-**1. Mobile Design & Development (Closed on 10th of April)**
+**1. Feasibility Study of Cultural Heritage (Closed on 8th of March)**
 
-This isssue includes the first version of the mobile application design. This design work consists a launch page and registration (sign up and login) - as device can keep credentials the user shall not be expected to login every time user opens the app. We have completed the first version and presented on the class on 10th of April.
 
-We have received a positive feedback from Ms. Uskudarli.
+**2. High Level Architecture Formation (Closed on 17th of March)**
 
-**2. Milestone Integration to Project Plan (Closed on 10th of April)**
 
-After our presentation session for the project plan milestone, Ms. Uskudarli has suggested us to collect milestone reports as inventory for the associated milestones. She shared a requirement list for the milestones on Piazza as well. 
+**3. Create Base Project in Spring Framework (Closed on 20th of March)**
 
-We have started to keep milestone reports from then and present them in class as a ritual. Our milestone reports cover about the issues that we closed, our aim for that sprint and what is our next step.
 
-We have also integrated the missing miletones to our project plan as well. We finalized the complete milestone list on the 3rd of April on our team meeting.
+**4. Create Base UI Project (Closed on 31th of March)**
 
-**3. Web UI Improvements on Add Heritage Item (Closed on 9th of April)**
-
-The improvement progress for the "Add Heritage Item" consissted below work:
-
-* Changes made based on web mock-up v3
-* Adding Heritage Item page is redesigned
-* Logo is added 
+**5. Project Plan Design (Closed on 10th of April)**
 
 All the issues has been commented on and discussed on Github as a team. 
 
-_Next Milestone: Creating System V1_ 
+_Next Milestone: Sanity Check With Registration Prototype_ 
