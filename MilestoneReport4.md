@@ -3,10 +3,10 @@
 
 This milestone consists of the issues stated below:
 
-2. High Level Design
-3. Create Base Project in Spring Framework
-4. Create Base UI Project
-5. Project Plan Design
+1. High Level Design
+2. Create Base Project in Spring Framework
+3. Create Base UI Project
+4. Project Plan Design
 
 
 A brieft summary about the milestone could be also found below:
