@@ -136,7 +136,8 @@ The Hypothesis  is a single-page web application, which can be called embedded a
 1. HTML, PDF, video, books. News, blogs, scientific articles, legislation, regulations, Terms of Service, etc.
 
 ### As the latest web annotation standards suggest, it adds an annotation layer to any content an annotation service runs on a remote server.
-### Data can flow in both directions: from the annotated content to the client and vice versa, just like the annotation data model suggest the relationship between source, target and the annotation. Communication with the annotation service is also bidirectional, making use of an HTTP API and a WebSocket connection.
+### Data can flow in both directions: from the annotated content to the client and vice versa, just like the annotation data model suggest the relationship between source, target and the annotation. Communication with the annotation service is also bidirectional, making use of an HTTP API and a WebSocket connection.![hypoarch](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/Images/HypoArch.png)
+
    
  
 There are two crucial parts to the system:
