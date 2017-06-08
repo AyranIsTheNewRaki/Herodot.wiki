@@ -1,5 +1,4 @@
-to be consolidated with the team decision after synch up 
-meanwhile the draft can be viewed under [Draft research](https://1drv.ms/u/s!AjsBLtiXHuuRgtQDTAdPFZwYkzIkUw)
+the draft research conducted can be viewed under [Draft research](https://1drv.ms/u/s!AjsBLtiXHuuRgtQDTAdPFZwYkzIkUw)
 
 ## [WEB ANNOTATION ARCHITECTURE](https://www.w3.org/annotation/diagrams/annotation-architecture.svg) 
 Click the link above to see all the steps 
