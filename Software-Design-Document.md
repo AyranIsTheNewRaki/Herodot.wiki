@@ -1,3 +1,4 @@
+The full Software Design Document which is called Heredot Document package can be viewed here. [Heredot Doc Package v4](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/Heredot%20Package%20v4.docx)
 
 # The preliminary Software Design Document 
 ## The High Level Entity Relationship Diagram
