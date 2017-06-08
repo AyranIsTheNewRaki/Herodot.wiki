@@ -1,3 +1,6 @@
+More Detailed info on Hypothes.is and how it is utilized can be viewed here: 
+[Hypothes.is utilization in Heredot](https://github.com/AyranIsTheNewRaki/Herodot/wiki/Hypothes.is-as-a-annotation-solution-utilization-through-the-Heredot)
+
 the draft research conducted can be viewed under [Draft research](https://1drv.ms/u/s!AjsBLtiXHuuRgtQDTAdPFZwYkzIkUw)
 
 ## [WEB ANNOTATION ARCHITECTURE](https://www.w3.org/annotation/diagrams/annotation-architecture.svg) 
