@@ -101,7 +101,17 @@ While working on the research, we have witnessed history happening as we were br
 
 _As recommended by the W3C, the workflow of the annotations can be followed easily through the diagram they have published as part of the announcement. (w3.org annotations working group, n.d.)_
 _Below you could find the visual guideline_
- 
+ ![anno1](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/Images/Anno1.PNG)
+![anno2](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/Images/Anno2.PNG)
+![anno3](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/Images/Anno3.PNG)
+![anno4](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/Images/Anno4.PNG)
+![anno5](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/Images/Anno5.PNG)
+![anno6](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/Images/Anno6.PNG)
+![anno7](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/Images/Anno7.PNG)
+![anno8](https://github.com/AyranIsTheNewRaki/Herodot/blob/master/Documents/Images/Anno8.PNG)
+
+
+
        
 
 Figure 4 Web Annotation Architecture Explained (Visual Guideline)
